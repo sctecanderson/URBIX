@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "URBIX",
+    "slug": "urbix",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-sqlite",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "O URBIX usa a câmera para registrar ocorrências.",
+          "microphonePermission": "O URBIX usa o microfone para gravar o áudio do vídeo.",
+          "recordAudioAndroid": true
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "O URBIX acessa a galeria para você escolher a foto ou o vídeo da ocorrência.",
+          "cameraPermission": "O URBIX usa a câmera para registrar ocorrências.",
+          "microphonePermission": "O URBIX usa o microfone para gravar o áudio do vídeo."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "O URBIX usa sua localização para marcar onde a ocorrência aconteceu."
+        }
+      ],
+      "expo-video"
+    ],
+    "scheme": "urbix",
+    "backgroundColor": "#0A0D12",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
